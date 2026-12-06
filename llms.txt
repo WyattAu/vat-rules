@@ -1,0 +1,14 @@
+# vat-rules
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [vat-rules](https://docs.rs/vat-rules): v?, 
+
+## Docs
+
+- [vat-rules site](https://vat-rules.wyattau.com/)
+- [Source](https://github.com/WyattAu/vat-rules)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
